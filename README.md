@@ -72,7 +72,7 @@ npx skills add ffmpeg-video-editor
 Or clone directly:
 
 ```bash
-git clone https://github.com/agentskills/ffmpeg-video-editor
+git clone https://github.com/bryanwhl/ffmpeg-video-editor
 cd ffmpeg-video-editor
 chmod +x scripts/*.sh
 ```
